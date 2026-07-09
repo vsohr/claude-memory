@@ -6,3 +6,6 @@ coverage/
 .env
 .env.local
 *.tgz
+
+# Local git worktrees (per user CLAUDE.md convention)
+worktrees/
